@@ -20,3 +20,9 @@ BAR Mechanical LLC is a commercial HVAC and plumbing company serving the Houston
 - 1-year HVAC labor warranty; manufacturer warranties (commonly one year on systems and parts) are passed along to the customer.
 - Preventative maintenance is recommended seasonally — before heavy AC use and before using the heating system.
 - Air filters should be checked every month and changed when dirty.
+
+## Website pages
+- Home: overview, services, how it works, FAQ
+- Services: commercial HVAC, commercial plumbing, preventative maintenance (details)
+- About: company story, experience, licenses
+- Contact: quote request form, phone and email
